@@ -6,4 +6,4 @@
 
 **What I learned:** I learned how to identify SQL injection, XSS, authentication and other security vulnerabilities, fix them, test the application, and document security improvements. Today also, I completed the final project documentation and submission preparation.
 
-![output](output_project.png)
+![output](output_project.png.png)
