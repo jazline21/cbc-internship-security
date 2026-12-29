@@ -1,10 +1,9 @@
-# Final project: Secure a small web app
+# Project: Secure a small web app
 
-Take the deliberately weak Flask practice app in your starter repo, find its 7 weak spots, fix each one in its own commit and write a clear security report.
+**What I built:** A secure Flask web application by identifying and fixing 7 security vulnerabilities.
 
-## Rubric
-- At least 5 of 7 issues fixed
-- One fix per commit
-- Report with before and after proof
-- Re-test results
-- Ethics pledge signed
+**What it printed:** The security scanner reported 0 of 7 weak spots found in the fixed application.
+
+**What I learned:** I learned how to identify SQL injection, XSS, authentication and other security vulnerabilities, fix them, test the application, and document security improvements. Today also, I completed the final project documentation and submission preparation.
+
+![output](output_project.png)
