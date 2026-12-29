@@ -18,3 +18,13 @@ Run every script from this folder, for example `python day-01/...`.
 - `make_my_data.py`
 
 CareerByteCode Team
+
+
+## Ethics Pledge
+
+I pledge to use my cybersecurity knowledge responsibly and ethically.
+I will respect user privacy, protect sensitive information, and use
+security tools only with proper authorization. I will not use my
+knowledge to harm others or access systems without permission.
+
+I will only test systems I own or have explicit permission to test.
